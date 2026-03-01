@@ -1,0 +1,40 @@
+kafka:
+  bootstrap_servers: "localhost:19092"
+  group_id: "inference-consumer"
+  auto_offset_reset: "earliest"
+  enable_auto_commit: false
+  batch_size: 100
+  poll_timeout: 1.0
+  output_topic: "inference_events"
+  dlq_topic: "inference_events_dlq"
+
+schemas:
+  base_path: "schemas"
+
+features:
+  path: "features/user_features.json"
+
+models:
+  login_anomaly:
+    topic: "app_logs_login"
+    schema_name: "app_log_type_login"
+    threshold: 0.5
+    model_params: {}
+    sliding_window:
+      enabled: true
+      window_size: 20
+      ttl_seconds: 3600
+      backend: "in_memory"
+  data_exfil:
+    topic: "app_logs_exfil"
+    schema_name: "app_log_type_exfil"
+    threshold: 0.3
+    anomaly_types:
+      - "exfil"
+      - "suspicious_upload"
+    model_params: {}
+    sliding_window:
+      enabled: false
+
+logging:
+  level: "INFO"

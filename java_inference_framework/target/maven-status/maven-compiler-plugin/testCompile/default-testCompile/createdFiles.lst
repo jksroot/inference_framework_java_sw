@@ -1,0 +1,8 @@
+com/example/inferenceframework/config/ConfigLoaderTest.class
+com/example/inferenceframework/features/FeatureStoreTest.class
+com/example/inferenceframework/slidingwindow/FileSlidingWindowStoreTest.class
+com/example/inferenceframework/slidingwindow/InMemorySlidingWindowStoreTest.class
+com/example/inferenceframework/models/ModelRegistryTest.class
+com/example/inferenceframework/processing/LogProcessorTest.class
+com/example/inferenceframework/output/OutputEventTest.class
+com/example/inferenceframework/schema/SchemaValidatorTest.class

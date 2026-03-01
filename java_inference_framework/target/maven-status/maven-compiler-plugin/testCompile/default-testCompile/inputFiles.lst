@@ -1,0 +1,8 @@
+/Users/jsahu/tmp/t-o3yJoRBlCpN7eVw3vcGRg/testbed/inference_framework/java_inference_framework/src/test/java/com/example/inferenceframework/config/ConfigLoaderTest.java
+/Users/jsahu/tmp/t-o3yJoRBlCpN7eVw3vcGRg/testbed/inference_framework/java_inference_framework/src/test/java/com/example/inferenceframework/features/FeatureStoreTest.java
+/Users/jsahu/tmp/t-o3yJoRBlCpN7eVw3vcGRg/testbed/inference_framework/java_inference_framework/src/test/java/com/example/inferenceframework/models/ModelRegistryTest.java
+/Users/jsahu/tmp/t-o3yJoRBlCpN7eVw3vcGRg/testbed/inference_framework/java_inference_framework/src/test/java/com/example/inferenceframework/output/OutputEventTest.java
+/Users/jsahu/tmp/t-o3yJoRBlCpN7eVw3vcGRg/testbed/inference_framework/java_inference_framework/src/test/java/com/example/inferenceframework/processing/LogProcessorTest.java
+/Users/jsahu/tmp/t-o3yJoRBlCpN7eVw3vcGRg/testbed/inference_framework/java_inference_framework/src/test/java/com/example/inferenceframework/schema/SchemaValidatorTest.java
+/Users/jsahu/tmp/t-o3yJoRBlCpN7eVw3vcGRg/testbed/inference_framework/java_inference_framework/src/test/java/com/example/inferenceframework/slidingwindow/FileSlidingWindowStoreTest.java
+/Users/jsahu/tmp/t-o3yJoRBlCpN7eVw3vcGRg/testbed/inference_framework/java_inference_framework/src/test/java/com/example/inferenceframework/slidingwindow/InMemorySlidingWindowStoreTest.java

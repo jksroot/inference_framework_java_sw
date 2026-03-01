@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "event_id": {"type": "string"},
+    "log_type": {"type": "string"},
+    "ip_address": {"type": "string"},
+    "event_timestamp": {"type": "string"},
+    "user_id": {"type": "string"},
+    "user_agent": {"type": "string"},
+    "country_code": {"type": "string"}
+  },
+  "required": ["event_id", "log_type", "ip_address", "event_timestamp", "user_id"]
+}
